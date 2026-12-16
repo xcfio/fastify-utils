@@ -1,4 +1,5 @@
 {
     "conventionalCommits.scopes": ["fastify-utils"],
-    "oxc.configPath": "oxlint.config.mts"
+    "oxc.configPath": "oxlint.config.mts",
+    "js/ts.tsdk.path": "node_modules\\typescript"
 }
