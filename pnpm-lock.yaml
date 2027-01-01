@@ -212,8 +212,8 @@ importers:
         specifier: '>=5.12.10'
         version: 5.12.10
       typebox:
-        specifier: '>=1.4.11'
-        version: 1.4.11
+        specifier: '>=1.4.13'
+        version: 1.4.13
     devDependencies:
       '@types/node':
         specifier: ^26.6.12
@@ -1683,8 +1683,8 @@ packages:
     resolution: {integrity: sha512-5TQbihhOQGZQDBHqXR082w27+IwgoNSnC2Xg0+FMIS7vIoMVbLSbw1idmBh4jyquCXh1c027yBfUNwNsEocBVA==}
     hasBin: true
 
-  typebox@1.4.11:
-    resolution: {integrity: sha512-CWtbC/RHc/4B7Mboz+8pBLAfCkbFTrSB19+TvWOxPgmHjdPBu8LdyetsXqKYCsvqCry2FuoeDyKFbrxwOUzk5Q==}
+  typebox@1.4.13:
+    resolution: {integrity: sha512-8yHx/kHpgzmk1hBFHGkx6ok2Ncsr2Y34Hm1jCxgVVw1ZsQvWT9x5bbRQN4u/YzD5qFTF9Bi64UlEEeaAljXsRQ==}
 
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
@@ -2947,7 +2947,7 @@ snapshots:
       '@turbo/windows-64': 2.11.18
       '@turbo/windows-arm64': 2.11.18
 
-  typebox@1.4.11: {}
+  typebox@1.4.13: {}
 
   typescript@7.1.2:
     optionalDependencies:
@@ -3007,7 +3007,7 @@ snapshots:
       picomatch: 4.0.7
       std-env: 4.3.0
       tinybench: 6.2.5
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
       vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)
       why-is-node-running: 3.2.1
